@@ -1,4 +1,5 @@
 # LED automation
+
 RGB+White LEDs controlled by an Arduino (Mega 2560), and a web server that integrates with [Home Assistant](https://homeassistant.io)
 
 Server is written in Rust, using the Actix framework.
@@ -8,7 +9,7 @@ Check out the [hardware details](./README_HARDWARE.md) for a history and current
 ## Installation
 
 0. Download and install dependencies:
-- Rust Compiler: follow the instructions on <https://rustup.rs>
+- Rust Compiler: follow the instructions on [https://rustup.rs](https://rustup.rs)
 
 1. Clone this repo to a location of your choice
 
@@ -78,7 +79,7 @@ Run the following commands
 
 ## Part 2: Set up Cargo/Rust config
 
-Add the following to your local `$HOME/.cargo/config`:
+Add the following to your `$HOME/.cargo/config.toml`:
 
 ```
 [target.arm-unknown-linux-gnueabihf]
