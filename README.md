@@ -47,11 +47,13 @@ sudo journalctl -u led-foot.service
 ```
 
 5. (optional) you may need to adjust the permissions of the Arduino connected
-via USB (usually `/dev/ttyACM0` on Linux):
+via USB (usually `/dev/ttyACM0` on Linux). This involves adding your user to the
+`dialout` group, which owns the serial device.
 
 ```
-sudo chmod a+rw /dev/ttyACM0
+sudo usermod -a -G dialout pi
 ```
+
 
 6. (optional) set up with Home Assistant
 

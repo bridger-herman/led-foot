@@ -55,7 +55,7 @@ class LedFootRgbw(LightEntity):
 
     @property
     def supported_color_modes(self) -> set[ColorMode] | None:
-        return {ColorMode.BRIGHTNESS, ColorMode.ONOFF, ColorMode.RGBW}
+        return {ColorMode.RGBW}
 
     @property
     def supported_features(self) -> LightEntityFeature:
